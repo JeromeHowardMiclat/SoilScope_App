@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "SoilScope",
+    "slug": "soilscope",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/Logo.tsx",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/images/Logo.tsx",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.soilscope",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Allow SoilScope to access your camera to capture soil and plant images.",
+        "NSMicrophoneUsageDescription": "Allow SoilScope to access your microphone for audio-enabled features."
+      }
+    },
+    "android": {
+      "package": "com.yourname.soilscope",
+      "permissions": ["CAMERA", "RECORD_AUDIO"]
+    }
+  },
+  "web": {
+    "favicon": "./assets/favicon.png"
+  },
+  "plugins": [
+    [
+      "expo-camera",
+      {
+        "cameraPermission": "Allow SoilScope to access your camera",
+        "microphonePermission": "Allow SoilScope to access your microphone",
+        "recordAudioAndroid": true
+      }
+    ],
+    ["expo-secure-store", {}],
+    [
+      "expo-splash-screen",
+      {
+        "backgroundColor": "#ffffff",
+        "image": "./assets/images/Logo.tsx  ",
+        "imageWidth": 200,
+        "resizeMode": "contain"
+      }
+    ]
+  ]
+}

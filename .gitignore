@@ -1,0 +1,118 @@
+############################################
+# GLOBAL IGNORE SETTINGS FOR FULL STACK APP
+# Covers both SoilScope-FE (frontend) and SoilScope-BE (backend)
+############################################
+
+# ─────────────────────────────
+# 1. Node.js dependencies
+# ─────────────────────────────
+node_modules/
+*/node_modules/
+
+# ─────────────────────────────
+# 2. Environment & Secrets
+# ─────────────────────────────
+# Never commit API keys, Firebase configs, or other secrets
+.env
+.env.local
+.env*.local
+.env.production
+.env.development
+
+# Firebase service account key (VERY sensitive)
+firebaseServiceAccount.json
+*-service-account.json
+
+# Private keys & certificates
+*.pem
+*.key
+*.p8
+*.p12
+*.jks
+*.mobileprovision
+*.cer
+
+# ─────────────────────────────
+# 3. Build & Generated Files
+# ─────────────────────────────
+# Expo / React Native build outputs
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+android/
+ios/
+*.apk
+*.aab
+
+# Backend build outputs
+lib/
+dist/
+build/
+coverage/
+*.tar.gz
+*.zip
+
+# ─────────────────────────────
+# 4. OS & Editor Junk Files
+# ─────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+# ─────────────────────────────
+# 5. Debug & Log Files
+# ─────────────────────────────
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# ─────────────────────────────
+# 6. TypeScript Build Info
+# ─────────────────────────────
+*.tsbuildinfo
+
+# ─────────────────────────────
+# 7. Firebase Local Files
+# ─────────────────────────────
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
+firestore.indexes.json
+firestore.rules
+
+# ─────────────────────────────
+# 8. Cache Directories
+# ─────────────────────────────
+.cache/
+.parcel-cache/
+.npm
+.eslintcache
+
+# ─────────────────────────────
+# 9. Expo Specific
+# ─────────────────────────────
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
